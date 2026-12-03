@@ -17,7 +17,7 @@ jobs:
         with:
           lfs: true
       - name: Install Nix
-        uses: nixbuild/nix-quick-install-action@v35
+        uses: nixbuild/nix-quick-install-action@v36
       - name: Update flake.lock
         uses: DeterminateSystems/update-flake-lock@main
         with:
