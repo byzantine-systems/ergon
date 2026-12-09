@@ -27,7 +27,7 @@ jobs:
           nix-permission-edict: true
 
       - name: Install Nix
-        uses: nixbuild/nix-quick-install-action@v35
+        uses: nixbuild/nix-quick-install-action@v36
 
       - name: Restore and save Nix store
         uses: nix-community/cache-nix-action@v7
